@@ -1,8 +1,5 @@
 {
  "TRENDSPIDER_BSKY": [
-  "https://bsky.app/profile/trendspider.com/post/3n3g4nlkpqn2v",
-  "https://bsky.app/profile/trendspider.com/post/3n3fzdqvbip2r",
-  "https://bsky.app/profile/trendspider.com/post/3n3fvwyason2n",
   "https://bsky.app/profile/trendspider.com/post/3n3ggpskwim2r",
   "https://bsky.app/profile/trendspider.com/post/3n3gdeuwpgj2t",
   "https://bsky.app/profile/trendspider.com/post/3n3g7ytv6q72v",
@@ -14,12 +11,12 @@
   "https://bsky.app/profile/trendspider.com/post/3n3i7qpnezq2r",
   "https://bsky.app/profile/trendspider.com/post/3n3ittiqh4a2n",
   "https://bsky.app/profile/trendspider.com/post/3n3iqhsuopo2k",
-  "https://bsky.app/profile/trendspider.com/post/3n3in4ulmql2n"
+  "https://bsky.app/profile/trendspider.com/post/3n3in4ulmql2n",
+  "https://bsky.app/profile/trendspider.com/post/3n3kq6pgpwb2g",
+  "https://bsky.app/profile/trendspider.com/post/3n3kficqlc42c",
+  "https://bsky.app/profile/trendspider.com/post/3n3kbacfv7d2c"
  ],
  "BARCHART_BSKY": [
-  "https://bsky.app/profile/barchart.com/post/3n36mqlwmjt2l",
-  "https://bsky.app/profile/barchart.com/post/3n36ycnhr3q2c",
-  "https://bsky.app/profile/barchart.com/post/3n36wai4o2o2t",
   "https://bsky.app/profile/barchart.com/post/3n36popqv262a",
   "https://bsky.app/profile/barchart.com/post/3n3bbmu3rfs26",
   "https://bsky.app/profile/barchart.com/post/3n3azvinguy2k",
@@ -31,7 +28,10 @@
   "https://bsky.app/profile/barchart.com/post/3n3h2kajlzv2f",
   "https://bsky.app/profile/barchart.com/post/3n3j56kd6xg27",
   "https://bsky.app/profile/barchart.com/post/3n3j3l2oudm2z",
-  "https://bsky.app/profile/barchart.com/post/3n3isu5wddz23"
+  "https://bsky.app/profile/barchart.com/post/3n3isu5wddz23",
+  "https://bsky.app/profile/barchart.com/post/3n3ko7gaiv626",
+  "https://bsky.app/profile/barchart.com/post/3n3knao4aqm25",
+  "https://bsky.app/profile/barchart.com/post/3n3km3u74gq2x"
  ],
  "QUANTHUSTLE": [
   "https://bsky.app/profile/quanthustle.bsky.social/post/3mpcapugqm22g",
@@ -51,7 +51,6 @@
   "https://bsky.app/profile/quanthustle.bsky.social/post/3mtt5lsqs3z2w"
  ],
  "EARNINGS_FORESIGHT": [
-  "https://bsky.app/profile/earningsforesight.bsky.social/post/3mzvgjf6uzk2f",
   "https://bsky.app/profile/earningsforesight.bsky.social/post/3mzxwwjx3ls2d",
   "https://bsky.app/profile/earningsforesight.bsky.social/post/3n22k4ouqjs26",
   "https://bsky.app/profile/earningsforesight.bsky.social/post/3n2bxlpco322s",
@@ -65,11 +64,10 @@
   "https://bsky.app/profile/earningsforesight.bsky.social/post/3n2yzslrpok2l",
   "https://bsky.app/profile/earningsforesight.bsky.social/post/3n33aj4umi22w",
   "https://bsky.app/profile/earningsforesight.bsky.social/post/3n3f6mx6gn226",
-  "https://bsky.app/profile/earningsforesight.bsky.social/post/3n3hu2zmni22o"
+  "https://bsky.app/profile/earningsforesight.bsky.social/post/3n3hu2zmni22o",
+  "https://bsky.app/profile/earningsforesight.bsky.social/post/3n3k55jwhpc2n"
  ],
  "GITHUB_TRENDING": [
-  "https://bsky.app/profile/github-trending.bsky.social/post/3n35kosswls2b",
-  "https://bsky.app/profile/github-trending.bsky.social/post/3n37xsf73hp2e",
   "https://bsky.app/profile/github-trending.bsky.social/post/3n37ugxyais2p",
   "https://bsky.app/profile/github-trending.bsky.social/post/3n3cbknpfnp2b",
   "https://bsky.app/profile/github-trending.bsky.social/post/3n3c67gb5zc2c",
@@ -82,6 +80,8 @@
   "https://bsky.app/profile/github-trending.bsky.social/post/3n3fcs7ikme27",
   "https://bsky.app/profile/github-trending.bsky.social/post/3n3htb4v3he2n",
   "https://bsky.app/profile/github-trending.bsky.social/post/3n3hzxfspq42y",
-  "https://bsky.app/profile/github-trending.bsky.social/post/3n3hwly6eq72p"
+  "https://bsky.app/profile/github-trending.bsky.social/post/3n3hwly6eq72p",
+  "https://bsky.app/profile/github-trending.bsky.social/post/3n3jzp63zyf2p",
+  "https://bsky.app/profile/github-trending.bsky.social/post/3n3jwcwanww2j"
  ]
 }
