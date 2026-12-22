@@ -1,8 +1,5 @@
 {
  "TRENDSPIDER_BSKY": [
-  "https://bsky.app/profile/trendspider.com/post/3n54ynrfjmz2l",
-  "https://bsky.app/profile/trendspider.com/post/3n54ui6hsda2u",
-  "https://bsky.app/profile/trendspider.com/post/3n54qbv54qt2r",
   "https://bsky.app/profile/trendspider.com/post/3n55b26an7r2x",
   "https://bsky.app/profile/trendspider.com/post/3n55noz7qzv2x",
   "https://bsky.app/profile/trendspider.com/post/3n55jgd3nkz2i",
@@ -14,7 +11,10 @@
   "https://bsky.app/profile/trendspider.com/post/3n57fskq53x2x",
   "https://bsky.app/profile/trendspider.com/post/3n5a64ekylg2j",
   "https://bsky.app/profile/trendspider.com/post/3n5a2qy7amz2u",
-  "https://bsky.app/profile/trendspider.com/post/3n57xfgkhsa27"
+  "https://bsky.app/profile/trendspider.com/post/3n57xfgkhsa27",
+  "https://bsky.app/profile/trendspider.com/post/3n5boo66rav2x",
+  "https://bsky.app/profile/trendspider.com/post/3n5blojtw7d2r",
+  "https://bsky.app/profile/trendspider.com/post/3n5bid4xoz224"
  ],
  "BARCHART_BSKY": [
   "https://bsky.app/profile/barchart.com/post/3n53evao4k725",
@@ -68,9 +68,6 @@
   "https://bsky.app/profile/earningsforesight.bsky.social/post/3n57hsnxcwk2b"
  ],
  "GITHUB_TRENDING": [
-  "https://bsky.app/profile/github-trending.bsky.social/post/3n524lg5hf424",
-  "https://bsky.app/profile/github-trending.bsky.social/post/3n547n3hmtp2n",
-  "https://bsky.app/profile/github-trending.bsky.social/post/3n54n2545jo2n",
   "https://bsky.app/profile/github-trending.bsky.social/post/3n54jp2ydp52c",
   "https://bsky.app/profile/github-trending.bsky.social/post/3n54gdll5vl2p",
   "https://bsky.app/profile/github-trending.bsky.social/post/3n54tqrvqyt2s",
@@ -82,6 +79,9 @@
   "https://bsky.app/profile/github-trending.bsky.social/post/3n5725thml42l",
   "https://bsky.app/profile/github-trending.bsky.social/post/3n5azuabfxh24",
   "https://bsky.app/profile/github-trending.bsky.social/post/3n5awixaixt2s",
-  "https://bsky.app/profile/github-trending.bsky.social/post/3n5at5rjwvk2n"
+  "https://bsky.app/profile/github-trending.bsky.social/post/3n5at5rjwvk2n",
+  "https://bsky.app/profile/github-trending.bsky.social/post/3n5brd7rh352y",
+  "https://bsky.app/profile/github-trending.bsky.social/post/3n5bny5ejd627",
+  "https://bsky.app/profile/github-trending.bsky.social/post/3n5bkmtjjls2p"
  ]
 }
